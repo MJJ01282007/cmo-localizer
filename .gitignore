@@ -1,0 +1,25 @@
+# 构建产物
+build/
+out/
+bin/
+obj/
+*.dll
+*.pdb
+*.zip
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# 编辑器
+.vs/
+.vscode/
+*.user
+
+# 游戏文件绝不入库
+*.exe
+*.scen
+*.campaign
+*.db3
+*.ini
