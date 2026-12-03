@@ -1,6 +1,7 @@
-﻿import shutil, os, re
-game = r"D:\Games\CMO\game"
-simple = r"D:\Games\CMO\cn\simple"
+import _paths as P
+import shutil, os, re
+game = r"P.GAME"
+simple = r"P.BUILD"
 shutil.copy2(os.path.join(simple,"CMOSimpleLoc.dll"), os.path.join(game,"CMOSimpleLoc.dll"))
 shutil.copy2(os.path.join(simple,"exact.tsv"), os.path.join(game,"exact.tsv"))
 

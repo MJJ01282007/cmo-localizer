@@ -1,7 +1,8 @@
-﻿# -*- coding: utf-8 -*-
+# -*- coding: utf-8 -*-
 import re, os, glob, json
-DICT = r"D:\Games\CMO\cn\simple\exact.tsv"
-ROOT = r"D:\Games\CMO\game\Scenarios"
+import _paths as P
+DICT = r"P.DICT"
+ROOT = r"P.SCEN"
 d = set()
 with open(DICT, encoding="utf-8") as f:
     for line in f:
@@ -28,7 +29,7 @@ lst = sorted(missing.items(), key=lambda x: -len(x[0]))
 print("unique missing blocks:", len(lst))
 tot = sum(len(k) for k,_ in lst)
 print("total chars:", tot)
-out = r"D:\Games\CMO\tools\missing_blocks.json"
+out = r"P.WORK\missing_blocks.json"
 json.dump([{"en":k,"n":v} for k,v in lst], open(out,"w",encoding="utf-8"), ensure_ascii=False, indent=1)
 print("written", out)
 for k,v in lst[:10]: print("  [%d] %s" % (len(k), k[:110]))

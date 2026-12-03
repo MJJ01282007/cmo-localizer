@@ -1,5 +1,6 @@
-﻿# -*- coding: utf-8 -*-
-p = r"D:\Games\CMO\cn\simple\exact.tsv"
+import _paths as P
+# -*- coding: utf-8 -*-
+p = r"P.DICT"
 add = [
     ("Manual Engage Target", "手动交战目标"),
     ("Unit / Group Doctrine", "单位/编组条令"),

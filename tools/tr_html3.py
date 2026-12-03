@@ -1,8 +1,9 @@
-﻿# -*- coding: utf-8 -*-
+# -*- coding: utf-8 -*-
 import re, os, glob, shutil, sys
-DICT = r"D:\Games\CMO\cn\simple\exact.tsv"
-ROOT = r"D:\Games\CMO\game\Scenarios"
-BAK  = r"D:\Games\CMO\backup_scenarios_html"
+import _paths as P
+DICT = r"P.DICT"
+ROOT = r"P.SCEN"
+BAK  = r"P.BACKUP_HTML"
 d = {}
 with open(DICT, encoding="utf-8") as f:
     for line in f:

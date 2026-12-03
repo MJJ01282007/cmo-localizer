@@ -1,12 +1,13 @@
-﻿import json, os
-src = r"D:\Games\CMO\cn\pack\CMOLocalizer.json"
+import _paths as P
+import json, os
+src = r"P.WORK\cn\pack\CMOLocalizer.json"
 j = json.load(open(src, encoding="utf-8"))
 exact = j["exact"]; words = j["words"]
 
 def esc(s):
     return s.replace("\\", "\\\\").replace("\t", "\\t").replace("\n", "\\n").replace("\r", "\\r")
 
-out = r"D:\Games\CMO\cn\simple\exact.tsv"
+out = r"P.DICT"
 os.makedirs(os.path.dirname(out), exist_ok=True)
 n = 0
 with open(out, "w", encoding="utf-8", newline="\n") as f:

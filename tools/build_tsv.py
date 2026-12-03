@@ -1,8 +1,9 @@
 # -*- coding: utf-8 -*-
 """Build missing_zh.tsv from missing_blocks.json + zh_p*.json translation parts."""
 import json, os, re, glob, sys
+import _paths as P
 
-BASE = r"D:\Games\CMO\tools"
+BASE = r"P.WORK"
 SRC = os.path.join(BASE, "missing_blocks.json")
 OUT = os.path.join(BASE, "missing_zh.tsv")
 

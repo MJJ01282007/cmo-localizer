@@ -1,10 +1,11 @@
 # -*- coding: utf-8 -*-
 """合并 scen_p0..p3.tsv 到 exact.tsv（去重），并复制到游戏目录。"""
 import io, os, shutil, sys
+import _paths as P
 
-SRC = r"D:\Games\CMO\cn\simple\exact.tsv"
-GAME = r"D:\Games\CMO\game\exact.tsv"
-PARTS = [r"D:\Games\CMO\tools\scen_p%d.tsv" % i for i in range(4)]
+SRC = r"P.DICT"
+GAME = r"P.GAME\exact.tsv"
+PARTS = [r"P.WORK\scen_p%d.tsv" % i for i in range(4)]
 
 
 def unesc(s):

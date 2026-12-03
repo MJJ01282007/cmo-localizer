@@ -1,10 +1,11 @@
 # -*- coding: utf-8 -*-
 """把 exact.tsv 里的译文写回 .scen 的 <ScenDescription>（HTML 实体转义区）。"""
 import io, os, re, sys, html as H, shutil
+import _paths as P
 
-DICT = r"D:\Games\CMO\cn\simple\exact.tsv"
-ROOT = r"D:\Games\CMO\game\Scenarios"
-BAK  = r"D:\Games\CMO\backup_scen"
+DICT = r"P.DICT"
+ROOT = r"P.SCEN"
+BAK  = r"P.BACKUP_SCEN"
 
 INNER = re.compile(r'(<([a-zA-Z][a-zA-Z0-9]*)(?:\s[^<>]*)?>)([^<>]+)(</\2>)')
 SKIP = {"script", "style", "title", "meta", "link"}

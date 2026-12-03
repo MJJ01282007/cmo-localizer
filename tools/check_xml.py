@@ -1,6 +1,7 @@
-﻿# -*- coding: utf-8 -*-
+# -*- coding: utf-8 -*-
 import os, glob, xml.etree.ElementTree as ET
-ROOT = r"D:\Games\CMO\game\Scenarios"
+import _paths as P
+ROOT = r"P.SCEN"
 bad = []
 for p in glob.glob(os.path.join(ROOT, "**", "*.campaign"), recursive=True) + glob.glob(os.path.join(ROOT, "**", "*.scen"), recursive=True):
     try:

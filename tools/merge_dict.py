@@ -1,6 +1,7 @@
-﻿# -*- coding: utf-8 -*-
-src = r"D:\Games\CMO\tools\missing_zh.tsv"
-dst = r"D:\Games\CMO\cn\simple\exact.tsv"
+import _paths as P
+# -*- coding: utf-8 -*-
+src = r"P.WORK\missing_zh.tsv"
+dst = r"P.DICT"
 ex = open(dst, encoding="utf-8").read()
 keys = set()
 for line in ex.split("\n"):

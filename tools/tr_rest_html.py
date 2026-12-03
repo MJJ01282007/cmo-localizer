@@ -1,7 +1,8 @@
-﻿# -*- coding: utf-8 -*-
+# -*- coding: utf-8 -*-
 import io,os,re,sys
-DICT=r"D:\Games\CMO\cn\simple\exact.tsv"
-ROOT=r"D:\Games\CMO\game\Scenarios"
+import _paths as P
+DICT=r"P.DICT"
+ROOT=r"P.SCEN"
 ex={}
 for ln in io.open(DICT,encoding="utf-8"):
     ln=ln.rstrip("\n")

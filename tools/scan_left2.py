@@ -1,5 +1,6 @@
-﻿import io,os,re,html
-ROOT=r"D:\Games\CMO\game\Scenarios"
+import _paths as P
+import io,os,re,html
+ROOT=r"P.SCEN"
 DESC=re.compile(r'<ScenDescription>(.*?)</ScenDescription>',re.S)
 INNER=re.compile(r'(<([a-zA-Z][a-zA-Z0-9]*)(?:\s[^<>]*)?>)([^<>]+)(</\2>)')
 SKIP={"script","style","title"}

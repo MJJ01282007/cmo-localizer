@@ -1,5 +1,6 @@
-﻿import io,os,re,html,json
-root=r"D:\Games\CMO\game\Scenarios"
+import _paths as P
+import io,os,re,html,json
+root=r"P.SCEN"
 tot=0;files=0;blocks=[]
 SKIP={"script","style","title"}
 for dp,dn,fn in os.walk(root):
@@ -24,4 +25,4 @@ for b in blocks:
     seen.add(b["text"]);uniq.append(b)
 print("scen files with desc",files,"raw chars",tot)
 print("blocks",len(blocks),"unique",len(uniq),"uniq chars",sum(len(b["text"]) for b in uniq))
-io.open(r"D:\Games\CMO\tools\scen_en.json","w",encoding="utf-8").write(json.dumps(uniq,ensure_ascii=False,indent=1))
+io.open(r"P.WORK\scen_en.json","w",encoding="utf-8").write(json.dumps(uniq,ensure_ascii=False,indent=1))
